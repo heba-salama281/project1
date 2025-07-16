@@ -179,14 +179,14 @@ body{
 
 }
 .sec1-content h1{
-    font-size: 50px;
+    font-size: 60px;
     letter-spacing: 3px;
     color: white;
 }
 .sec1-content p{
     font-size: 20px;
     color: #cfcccc;
-    width:660px;
+    width:800px;
     margin: auto;
     line-height: 30px;
 }
@@ -455,7 +455,7 @@ body{
     text-align: left;
 }
 .offers-text p{
-    color: #363636;
+    color: #717171;
     margin-top: 10px;
 }
 .sec5-container{
@@ -496,6 +496,7 @@ body{
 .sec5-text-container ul li{
     margin: 30px 0;
     color: rgb(105, 104, 104);
+    list-style-type: symbols();
     
 }
 .navigator-container{
