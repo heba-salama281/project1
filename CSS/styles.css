@@ -184,7 +184,7 @@ body{
     color: white;
 }
 .sec1-content p{
-    font-size: 20px;
+    font-size: 18px;
     color: #cfcccc;
     width:800px;
     margin: auto;
@@ -197,7 +197,7 @@ body{
     font-size: 18px;
     border-radius: 20px;
     border:none;
-    margin: 10px 5px;
+    margin: 10px 0px;
     cursor:pointer
 }
 .sec1-content input[type='button']:hover{
@@ -693,6 +693,7 @@ input[type=button]{
 }
 .social-data a{
     font-weight: bold;
+    text-decoration: none;
 }
 .sec10-container{
     height: 700px !important;
